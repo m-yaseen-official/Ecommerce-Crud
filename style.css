@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Habibi&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kaushan+Script&family=Lilita+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif+JP:wght@200..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Teko:wght@300..700&family=Yellowtail&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  /* border: solid; */
+  /* position: relative; */
+}
+
+main{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  height: 12%;
+  border: solid;
+  font-size: clamp(1rem,2vw,2rem);
+  background-color:royalblue;
+  color: white;
+  border-radius: 10px;
+}
+
+.left-side button {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all .3s ease;
+  color: white;
+  background-color: black;
+}
+
+button:hover{
+  scale: 1.1;
+  color: white;
+  opacity: 0.8;
+}
+
+button:active{
+  scale: 0.9;
+  background-color: white;
+}
+
+.card-container{
+  overflow: hidden;
+  width: 100%;
+  height: 40%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 35px;
+  padding: 8px;
+}
+.card-product {
+  width: 20%;
+  padding: 10px;
+  background-color: white;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border:1px solid rgb(172, 172, 172);
+  border-radius: 10px;
+  box-shadow: 3px 0 10px rgb(193, 193, 193);
+
+}
+.title{
+  font-size: 28px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+}
+.description{
+  font-size: 14px;
+}
+.card-product img{
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+b{
+  font-size: 17px;
+}
+.card-bottom{
+  padding:5px  3px ;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.card-btns{
+  display: flex;
+  margin-top: 10px;
+  justify-content: space-between;
+}
+
+.card-btns button:nth-child(1){
+  background-color: goldenrod;
+  border-radius: 5px;
+  padding: 5px 15px; 
+  border: none;
+  color: white;
+}
+.card-btns button:nth-child(2){
+  background-color: darkred;
+  border-radius: 5px;
+  padding: 5px 15px; 
+  border: none;
+  color: white;
+}
+
+#overlay{
+  width:inherit;
+  height: inherit;
+  display: none;
+  position: absolute;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.863);
+}
+
+form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  border: solid;
+  padding:20px 40px 40px 40px;
+  font-family: "Montserrat" , system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: white;
+  border-radius: 12px;
+  
+}
+input,textarea{
+      cursor: text;
+      padding: 12px 20px;
+      width: 350px;
+      border-radius: 5px;
+      /* outline: none; */
+      outline-color: #0066cc;
+      border:1px solid rgb(134, 129, 129);
+     }
+
+input::placeholder{
+  font-variant-caps: all-petite-caps;
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgb(196, 196, 196);
+}
+
+textarea::placeholder{
+  font-weight: 600;
+  font-size: 1rem;
+    color: rgb(196, 196, 196);
+}
+.button-container{
+  width: 100%;
+  /* border: solid; */
+  display: flex;
+  justify-content: end;
+}
+.button-container button{
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 5px;
+  background-color: royalblue;
+  color: white;
+  border: none;
+  letter-spacing: 1px;
+}
+.button-container button:hover{
+  background-color: rgb(19, 19, 19);
+}
+.close{
+  text-align: center;
+  width: 2.2rem;
+  height: 3rem;
+  /* border: solid; */
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  color: #ccc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.close:hover{
+  color: red;
+}
